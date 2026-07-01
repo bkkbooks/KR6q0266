@@ -1,0 +1,69 @@
+canonical_identifier: bkk:krp/KR6q0266/v1
+canonical_location: https://kanripo.org/bkk/KR6q0266/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 四家語錄（序．引．跋）
+  identifiers:
+    alt_id:
+    - X69n1320
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X69/X69n1320.xml
+    old_id: X69n1320
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0266_000.yaml, hash: 'sha256:fc9f349a09d7b5d5983edfd368e51f93b98a94d4098ee08e58e8289374bd9d27'}
+  - {seq: 1, filename: KR6q0266_001.yaml, hash: 'sha256:1d57f3868d1eb4e6e48f312cad5b0e28df9d4f7f18e484f5dd5ceec6a83179b2'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6q0266_001.markers.yaml, hash: 'sha256:034c55037aa73117ba463fd1f6bd205010d93d425f0abf5d7a3501b2aecc8667'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6q0266_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 932
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0266_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: No. 1320-A 四家語錄序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0266_X_001-mulu-2
+    span:
+    - body
+    - 498
+    - 498
+  label: No. 1320-B 讀四家語錄引
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0266_X_001-mulu-3
+    span:
+    - body
+    - 676
+    - 676
+  label: No. 1320-C 刻四家語錄䟦
+  type: mulu
+  level: 1
+hash: sha256:47cb0897c33132dd4f41f3e3b84c288c2f7f63f7a1515fe4ca65c6b8785bc998
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: X

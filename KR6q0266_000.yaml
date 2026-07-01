@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0266/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 四家語錄（序．引．跋）
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X69/X69n1320.xml
+    old_id: X69n1320
+hash: sha256:fc9f349a09d7b5d5983edfd368e51f93b98a94d4098ee08e58e8289374bd9d27
