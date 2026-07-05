@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6q0266_000.yaml, hash: 'sha256:fc9f349a09d7b5d5983edfd368e51f93b98a94d4098ee08e58e8289374bd9d27'}
-  - {seq: 1, filename: KR6q0266_001.yaml, hash: 'sha256:1d57f3868d1eb4e6e48f312cad5b0e28df9d4f7f18e484f5dd5ceec6a83179b2'}
+  - {seq: 1, filename: KR6q0266_001.yaml, hash: 'sha256:966004e9772671db3bf62c174f2cf8f825b504e6ec980fd14f4bcf70e984c17e'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6q0266_001.markers.yaml, hash: 'sha256:034c55037aa73117ba463fd1f6bd205010d93d425f0abf5d7a3501b2aecc8667'}
+  - {seq: 0, role: markers, filename: assets/KR6q0266_000.markers.yaml, hash: 'sha256:8c330e734781a78b4b980256b464ff2aa777398b0353e22af520a9e09e027b68'}
+  - {seq: 1, role: markers, filename: assets/KR6q0266_001.markers.yaml, hash: 'sha256:ce221ddd99e54ec845dd6de42c46b3047cdccf71566fb8abce66dad35cce05c3'}
 table_of_contents:
 - ref:
     seq: 1
@@ -61,9 +62,6 @@ table_of_contents:
   label: No. 1320-C 刻四家語錄䟦
   type: mulu
   level: 1
-hash: sha256:47cb0897c33132dd4f41f3e3b84c288c2f7f63f7a1515fe4ca65c6b8785bc998
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:ae4126ee365a694900d4d1535771792c0f0c5f546c9b200866d6c874c5cb9524
 editions:
 - short: X
