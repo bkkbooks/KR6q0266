@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0266/v1
 canonical_location: https://kanripo.org/bkk/KR6q0266/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 四家語錄（序．引．跋）
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6q0266_000.yaml, hash: 'sha256:fc9f349a09d7b5d5983edfd368e51f93b98a94d4098ee08e58e8289374bd9d27'}
-  - {seq: 1, filename: KR6q0266_001.yaml, hash: 'sha256:966004e9772671db3bf62c174f2cf8f825b504e6ec980fd14f4bcf70e984c17e'}
+  - {seq: 1, filename: KR6q0266_001.yaml, hash: 'sha256:de6e455e3a817ba98390196bf6947bb445503dfaa046f907486b36c81993b096'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6q0266_000.markers.yaml, hash: 'sha256:8c330e734781a78b4b980256b464ff2aa777398b0353e22af520a9e09e027b68'}
-  - {seq: 1, role: markers, filename: assets/KR6q0266_001.markers.yaml, hash: 'sha256:ce221ddd99e54ec845dd6de42c46b3047cdccf71566fb8abce66dad35cce05c3'}
+  - {seq: 1, role: markers, filename: assets/KR6q0266_001.markers.yaml, hash: 'sha256:4a877fc148bf25a6f7e6ee0a007fda639d2e43a6d03754384e244653514349f7'}
 table_of_contents:
 - ref:
     seq: 1
@@ -62,6 +62,9 @@ table_of_contents:
   label: No. 1320-C 刻四家語錄䟦
   type: mulu
   level: 1
-hash: sha256:ae4126ee365a694900d4d1535771792c0f0c5f546c9b200866d6c874c5cb9524
+hash: sha256:190fe60fab2702884dd27b6a9950d9ddb56f81dfc507e67c70fb70a7dc1e3c63
 editions:
 - short: X
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
